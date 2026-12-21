@@ -10,7 +10,7 @@ Conduct RSA - "RSA.ipynb"
 Download our model weights from here:   
 https://drive.google.com/drive/folders/1KEsN83nPwUanBgO6a37CUkuK9EBSWpCw?usp=drive_link   
 
-Find all RDMs source data from here:
+Find all RDMs source data from here:   
 https://drive.google.com/drive/folders/11Kk7WYr4Rh1ZOvjRq0CVk19BH7SWYzsj?usp=sharing   
 
 Please cite:   
